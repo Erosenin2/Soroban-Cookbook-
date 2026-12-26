@@ -4,8 +4,8 @@
   "private": true,
   "description": "Full-stack Soroban Token dApp starter template with Freighter Wallet integration",
   "scripts": {
-    "dev": "node init && node initiate && vite",
-    "build": "node init && node initiate && vite build",
+    "dev": "node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
